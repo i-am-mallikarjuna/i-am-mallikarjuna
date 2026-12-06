@@ -23,8 +23,8 @@
   </g>
   <g font-size="14" fill="#e5e7eb" text-anchor="middle">
     <text x="115" y="72">C# / .NET</text><text x="115" y="112">ASP.NET Core</text><text x="115" y="152">REST APIs</text>
-    <text x="335" y="72">TypeScript</text><text x="335" y="112">Vue</text><text x="335" y="152">HTML / CSS</text>
+    <text x="335" y="72">TypeScript</text><text x="335" y="112">Angular</text><text x="335" y="152">HTML / CSS</text>
     <text x="555" y="72">SQL Server</text><text x="555" y="112">Stored Procs</text>
-    <text x="775" y="72">Git / GitHub</text><text x="775" y="112">GitHub Actions</text><text x="775" y="152">Docker</text>
+    <text x="775" y="72">Git / GitHub</text><text x="775" y="112">GitHub Actions</text><text x="775" y="152">TFS</text>
   </g>
 </svg>
